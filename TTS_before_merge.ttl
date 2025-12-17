@@ -1,0 +1,547 @@
+@prefix : <http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/> .
+
+<http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasAgent
+:hasAgent rdf:type owl:ObjectProperty ;
+          owl:inverseOf :memberOf ;
+          rdfs:domain :Team ;
+          rdfs:range :SupportAgent .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasArea
+:hasArea rdf:type owl:ObjectProperty ;
+         rdfs:domain :BRAS ;
+         rdfs:range :Area .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasCategory
+:hasCategory rdf:type owl:ObjectProperty ;
+             rdfs:domain :Ticket ;
+             rdfs:range :Category .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasCompensation
+:hasCompensation rdf:type owl:ObjectProperty ;
+                 rdfs:domain :Ticket ;
+                 rdfs:range :Compensation .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasDSLType
+:hasDSLType rdf:type owl:ObjectProperty ;
+            rdfs:domain :ServiceNumber ;
+            rdfs:range :DSLType .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasEscalation
+:hasEscalation rdf:type owl:ObjectProperty ;
+               rdfs:domain :Ticket ;
+               rdfs:range :Escalation .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasModem
+:hasModem rdf:type owl:ObjectProperty ;
+          rdfs:domain :ServiceNumber ;
+          rdfs:range :Modem .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasPackage
+:hasPackage rdf:type owl:ObjectProperty ;
+            rdfs:domain :ServiceNumber ;
+            rdfs:range :Package .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasPriority
+:hasPriority rdf:type owl:ObjectProperty ;
+             rdfs:domain :Ticket ;
+             rdfs:range :Priority .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasResponsibleTeam
+:hasResponsibleTeam rdf:type owl:ObjectProperty ;
+                    rdfs:domain :Compensation ;
+                    rdfs:range :Team .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasService
+:hasService rdf:type owl:ObjectProperty ;
+            owl:inverseOf :hasTicket ;
+            rdfs:domain :Ticket ;
+            rdfs:range :ServiceNumber .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasServiceNumber
+:hasServiceNumber rdf:type owl:ObjectProperty ;
+                  rdfs:domain :Customer ;
+                  rdfs:range :ServiceNumber .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasStatus
+:hasStatus rdf:type owl:ObjectProperty ;
+           rdfs:domain :Ticket ;
+           rdfs:range :Status .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasSupportTeam
+:hasSupportTeam rdf:type owl:ObjectProperty ;
+                rdfs:domain :Escalation ;
+                rdfs:range :Team .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/hasTicket
+:hasTicket rdf:type owl:ObjectProperty ;
+           rdfs:domain :ServiceNumber ;
+           rdfs:range :Ticket .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/manufacturedBy
+:manufacturedBy rdf:type owl:ObjectProperty ;
+                rdfs:domain :NetworkElement ;
+                rdfs:range :Manufacturer .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/memberOf
+:memberOf rdf:type owl:ObjectProperty .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/reportedBy
+:reportedBy rdf:type owl:ObjectProperty ;
+            rdfs:domain :Ticket ;
+            rdfs:range :Customer .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/servedBy
+:servedBy rdf:type owl:ObjectProperty ;
+          owl:inverseOf :servesService .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/servesService
+:servesService rdf:type owl:ObjectProperty ;
+               rdfs:domain :BRAS ;
+               rdfs:range :ServiceNumber .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15#durationInSeconds
+:durationInSeconds rdf:type owl:DatatypeProperty ;
+                   rdfs:domain :Escalation ,
+                               :Ticket ;
+                   rdfs:range xsd:integer .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Amount
+:Amount rdf:type owl:DatatypeProperty ;
+        rdfs:domain :Compensation ;
+        rdfs:range xsd:integer .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/AreaName
+:AreaName rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Area ;
+          rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/BirthDate
+:BirthDate rdf:type owl:DatatypeProperty ,
+                    owl:FunctionalProperty ;
+           rdfs:domain :Person ;
+           rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/CloseTime
+:CloseTime rdf:type owl:DatatypeProperty ,
+                    owl:FunctionalProperty ;
+           rdfs:domain :Ticket ;
+           rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/CompensationStatus
+:CompensationStatus rdf:type owl:DatatypeProperty ;
+                    rdfs:domain :Compensation ;
+                    rdfs:range [ rdf:type rdfs:Datatype ;
+                                 owl:oneOf [ rdf:type rdf:List ;
+                                             rdf:first "Approved" ;
+                                             rdf:rest [ rdf:type rdf:List ;
+                                                        rdf:first "Paid" ;
+                                                        rdf:rest [ rdf:type rdf:List ;
+                                                                   rdf:first "Pending" ;
+                                                                   rdf:rest [ rdf:type rdf:List ;
+                                                                              rdf:first "Rejected" ;
+                                                                              rdf:rest rdf:nil
+                                                                            ]
+                                                                 ]
+                                                      ]
+                                           ]
+                               ] .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/DSLnumber
+:DSLnumber rdf:type owl:DatatypeProperty ;
+           rdfs:domain :ServiceNumber ;
+           rdfs:range [ rdf:type rdfs:Datatype ;
+                        owl:onDatatype xsd:integer ;
+                        owl:withRestrictions ( [ xsd:minInclusive 1000000
+                                               ]
+                                               [ xsd:maxInclusive 9999999
+                                               ]
+                                             )
+                      ] .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/GigaByte
+:GigaByte rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Compensation ;
+          rdfs:range xsd:integer .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Governorate
+:Governorate rdf:type owl:DatatypeProperty ;
+             rdfs:domain :Area ;
+             rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/ID
+:ID rdf:type owl:DatatypeProperty ,
+             owl:FunctionalProperty ;
+    rdfs:domain :SupportAgent ;
+    rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/IP
+:IP rdf:type owl:DatatypeProperty ,
+             owl:FunctionalProperty ;
+    rdfs:domain :NetworkElement ;
+    rdfs:range [ rdf:type rdfs:Datatype ;
+                 owl:onDatatype xsd:string ;
+                 owl:withRestrictions ( [ xsd:pattern "^(\\d{1,3}\\.){3}\\d{1,3}$"
+                                        ]
+                                      )
+               ] .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/MacAddress
+:MacAddress rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain :NetworkElement ;
+            rdfs:range [ rdf:type rdfs:Datatype ;
+                         owl:onDatatype xsd:string ;
+                         owl:withRestrictions ( [ xsd:pattern "^([0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}$"
+                                                ]
+                                              )
+                       ] .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Model
+:Model rdf:type owl:DatatypeProperty ;
+       rdfs:domain :NetworkElement ;
+       rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Name
+:Name rdf:type owl:DatatypeProperty ;
+      rdfs:domain :Category ,
+                  :DSLType ,
+                  :Manufacturer ,
+                  :Package ,
+                  :Person ,
+                  :Priority ,
+                  :Status ,
+                  :Team ,
+                  :Ticket ;
+      rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/NationalID
+:NationalID rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain :Person ;
+            rdfs:range [ rdf:type rdfs:Datatype ;
+                         owl:onDatatype xsd:string ;
+                         owl:withRestrictions ( [ xsd:pattern "^[23]\\d{13}$"
+                                                ]
+                                              )
+                       ] .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Price
+:Price rdf:type owl:DatatypeProperty ;
+       rdfs:domain :Package ;
+       rdfs:range xsd:float .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Quota
+:Quota rdf:type owl:DatatypeProperty ;
+       rdfs:domain :Package ;
+       rdfs:range xsd:integer .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Validity
+:Validity rdf:type owl:DatatypeProperty ;
+          rdfs:domain :Compensation ;
+          rdfs:range xsd:integer .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/address
+:address rdf:type owl:DatatypeProperty ;
+         rdfs:domain :Person ;
+         rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/areaCode
+:areaCode rdf:type owl:DatatypeProperty ;
+          rdfs:domain :ServiceNumber ;
+          rdfs:range [ rdf:type rdfs:Datatype ;
+                       owl:onDatatype xsd:integer ;
+                       owl:withRestrictions ( [ xsd:minInclusive 1
+                                              ]
+                                              [ xsd:maxInclusive 100
+                                              ]
+                                            )
+                     ] .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/city
+:city rdf:type owl:DatatypeProperty ;
+      rdfs:domain :Area ;
+      rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/closeCode
+:closeCode rdf:type owl:DatatypeProperty ,
+                    owl:FunctionalProperty ;
+           rdfs:domain :Escalation ;
+           rdfs:range [ rdf:type rdfs:Datatype ;
+                        owl:onDatatype xsd:integer ;
+                        owl:withRestrictions ( [ xsd:minInclusive 1
+                                               ]
+                                               [ xsd:maxInclusive 1000
+                                               ]
+                                             )
+                      ] .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/customerType
+:customerType rdf:type owl:DatatypeProperty ;
+              rdfs:domain :Customer ;
+              rdfs:range [ rdf:type rdfs:Datatype ;
+                           owl:oneOf [ rdf:type rdf:List ;
+                                       rdf:first "Business" ;
+                                       rdf:rest [ rdf:type rdf:List ;
+                                                  rdf:first "Corporate" ;
+                                                  rdf:rest [ rdf:type rdf:List ;
+                                                             rdf:first "Government" ;
+                                                             rdf:rest [ rdf:type rdf:List ;
+                                                                        rdf:first "Residential" ;
+                                                                        rdf:rest rdf:nil
+                                                                      ]
+                                                           ]
+                                                ]
+                                     ]
+                         ] .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/openTime
+:openTime rdf:type owl:DatatypeProperty ,
+                   owl:FunctionalProperty ;
+          rdfs:domain :Ticket ;
+          rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/serviceStatus
+:serviceStatus rdf:type owl:DatatypeProperty ;
+               rdfs:domain :ServiceNumber ;
+               rdfs:range [ rdf:type rdfs:Datatype ;
+                            owl:oneOf [ rdf:type rdf:List ;
+                                        rdf:first "Active" ;
+                                        rdf:rest [ rdf:type rdf:List ;
+                                                   rdf:first "Pending" ;
+                                                   rdf:rest [ rdf:type rdf:List ;
+                                                              rdf:first "Suspended" ;
+                                                              rdf:rest [ rdf:type rdf:List ;
+                                                                         rdf:first "Terminated" ;
+                                                                         rdf:rest rdf:nil
+                                                                       ]
+                                                            ]
+                                                 ]
+                                      ]
+                          ] .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/solutionDescription
+:solutionDescription rdf:type owl:DatatypeProperty ;
+                     rdfs:domain :Escalation ;
+                     rdfs:range xsd:string .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/solvedTime
+:solvedTime rdf:type owl:DatatypeProperty ,
+                     owl:FunctionalProperty ;
+            rdfs:domain :Escalation ;
+            rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/ticketID
+:ticketID rdf:type owl:DatatypeProperty ,
+                   owl:FunctionalProperty ;
+          rdfs:domain :Ticket ;
+          rdfs:range xsd:integer .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/transferTime
+:transferTime rdf:type owl:DatatypeProperty ,
+                       owl:FunctionalProperty ;
+              rdfs:domain :Escalation ;
+              rdfs:range xsd:dateTime .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/usageLimit
+:usageLimit rdf:type owl:DatatypeProperty ;
+            rdfs:domain :Category ;
+            rdfs:range [ rdf:type rdfs:Datatype ;
+                         owl:oneOf [ rdf:type rdf:List ;
+                                     rdf:first 1 ;
+                                     rdf:rest [ rdf:type rdf:List ;
+                                                rdf:first 5 ;
+                                                rdf:rest rdf:nil
+                                              ]
+                                   ]
+                       ] .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/ADSL
+:ADSL rdf:type owl:Class ;
+      rdfs:subClassOf :DSLType ;
+      owl:disjointWith :FTTH ,
+                       :MSAN .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Area
+:Area rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/BRAS
+:BRAS rdf:type owl:Class ;
+      rdfs:subClassOf :NetworkElement .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Category
+:Category rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Compensation
+:Compensation rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Customer
+:Customer rdf:type owl:Class ;
+          rdfs:subClassOf :Person .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/DSLType
+:DSLType rdf:type owl:Class ;
+         owl:equivalentClass [ rdf:type owl:Class ;
+                               owl:unionOf ( :ADSL
+                                             :FTTH
+                                             :MSAN
+                                           )
+                             ] .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Escalation
+:Escalation rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/FTTH
+:FTTH rdf:type owl:Class ;
+      rdfs:subClassOf :DSLType ;
+      owl:disjointWith :MSAN .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/LogicalCase
+:LogicalCase rdf:type owl:Class ;
+             rdfs:subClassOf :Category .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/MSAN
+:MSAN rdf:type owl:Class ;
+      rdfs:subClassOf :DSLType .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Manufacturer
+:Manufacturer rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Modem
+:Modem rdf:type owl:Class ;
+       rdfs:subClassOf :NetworkElement .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/NetworkElement
+:NetworkElement rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Package
+:Package rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Person
+:Person rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/PhysicalCase
+:PhysicalCase rdf:type owl:Class ;
+              rdfs:subClassOf :Category .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Priority
+:Priority rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/ServiceNumber
+:ServiceNumber rdf:type owl:Class ;
+               rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasDSLType ;
+                                 owl:someValuesFrom :DSLType
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty :hasDSLType ;
+                                 owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+                                 owl:onClass :DSLType
+                               ] .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Status
+:Status rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/SupportAgent
+:SupportAgent rdf:type owl:Class ;
+              rdfs:subClassOf :Person .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Team
+:Team rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/minah/ontologies/2025/11/untitled-ontology-15/Ticket
+:Ticket rdf:type owl:Class .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

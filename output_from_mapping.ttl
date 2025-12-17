@@ -1,0 +1,1035 @@
+<http://example.com/tts/modem/Modem001%20> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem002> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem003> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem004> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem005> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem006> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem007> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem008> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem009> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem010> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem011> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem012> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem013> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem014> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem015> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem016> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem017> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem018> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem019> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem> .
+<http://example.com/tts/modem/Modem020> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Modem>;
+<http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX499" .
+<http://example.com/tts/bras/BRAS011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "ZX111" .
+<http://example.com/tts/modem/Modem013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX492" .
+<http://example.com/tts/bras/BRAS002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "ZX102" .
+<http://example.com/tts/modem/Modem005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX484" .
+<http://example.com/tts/modem/Modem006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX485" .
+<http://example.com/tts/modem/Modem014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX493" .
+<http://example.com/tts/bras/BRAS006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "ZX106" .
+<http://example.com/tts/modem/Modem015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX494" .
+<http://example.com/tts/modem/Modem009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX488" .
+<http://example.com/tts/bras/BRAS003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "ZX103" .
+<http://example.com/tts/modem/Modem010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX489" .
+<http://example.com/tts/modem/Modem004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX483" .
+<http://example.com/tts/modem/Modem018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX497" .
+<http://example.com/tts/modem/Modem002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX481" .
+<http://example.com/tts/modem/Modem017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX496" .
+<http://example.com/tts/bras/BRAS007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "ZX107" .
+<http://example.com/tts/bras/BRAS005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "ZX105" .
+<http://example.com/tts/bras/BRAS001%20> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "ZX101   " .
+<http://example.com/tts/bras/BRAS010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "ZX110" .
+<http://example.com/tts/modem/Modem003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX482" .
+<http://example.com/tts/modem/Modem016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX495" .
+<http://example.com/tts/modem/Modem008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX487" .
+<http://example.com/tts/modem/Modem007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX486" .
+<http://example.com/tts/modem/Modem011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX490" .
+<http://example.com/tts/bras/BRAS004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "ZX104" .
+<http://example.com/tts/modem/Modem001%20> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX480   " .
+<http://example.com/tts/modem/Modem012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX491" .
+<http://example.com/tts/modem/Modem019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "MX498" .
+<http://example.com/tts/bras/BRAS009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "ZX109" .
+<http://example.com/tts/bras/BRAS008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Model> "ZX108" .
+<http://example.com/tts/servicenumber/SVC001> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC002> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC003> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC004> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC005> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC006> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC007> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC008> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC009> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC010> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC011> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC012> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC013> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC014> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC015> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC016> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC017> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC018> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC019> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC020> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC021> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC022> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC023> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ServiceNumber> .
+<http://example.com/tts/servicenumber/SVC015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000015"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000018"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000013"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000011"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000006"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000014"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000002"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000001"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000016"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000020"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000007"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000005"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000004"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000010"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000009"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000003"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000019"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000008"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000023"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000017"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000021"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000022"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLnumber> "1000012"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/package/P01> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Package> .
+<http://example.com/tts/package/P02> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Package> .
+<http://example.com/tts/package/P03> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Package> .
+<http://example.com/tts/package/P04> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Package> .
+<http://example.com/tts/package/P05> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Package> .
+<http://example.com/tts/package/P06> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Package> .
+<http://example.com/tts/package/P07> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Package> .
+<http://example.com/tts/package/P08> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Package> .
+<http://example.com/tts/package/P09> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Package> .
+<http://example.com/tts/package/P10> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Package> .
+<http://example.com/tts/package/P08> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Price> "900"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example.com/tts/package/P02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Price> "400"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example.com/tts/package/P09> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Price> "1100"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example.com/tts/package/P03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Price> "590"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example.com/tts/package/P05> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Price> "970"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example.com/tts/package/P01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Price> "210"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example.com/tts/package/P07> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Price> "700"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example.com/tts/package/P10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Price> "1300"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example.com/tts/package/P04> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Price> "780"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example.com/tts/package/P06> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Price> "500"^^<http://www.w3.org/2001/XMLSchema#float> .
+<http://example.com/tts/area/AR04> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Governorate> "Cairo" .
+<http://example.com/tts/area/AR10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Governorate> "Cairo" .
+<http://example.com/tts/area/AR07> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Governorate> "Cairo" .
+<http://example.com/tts/area/AR02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Governorate> "Alexandria" .
+<http://example.com/tts/area/AR08> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Governorate> "Cairo" .
+<http://example.com/tts/area/AR06> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Governorate> "Cairo" .
+<http://example.com/tts/area/AR01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Governorate> "Alexandria" .
+<http://example.com/tts/area/AR05> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Governorate> "Cairo" .
+<http://example.com/tts/area/AR09> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Governorate> "Cairo" .
+<http://example.com/tts/area/AR03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Governorate> "Alexandria" .
+<http://example.com/tts/escalation/ESC2> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasSupportTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/escalation/ESC8> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasSupportTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/escalation/ESC7> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasSupportTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/escalation/ESC10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasSupportTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/escalation/ESC5> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasSupportTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/escalation/ESC6> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasSupportTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/escalation/ESC9> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasSupportTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/escalation/ESC1> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasSupportTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/escalation/ESC3> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasSupportTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/escalation/ESC4> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasSupportTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/ticket/T001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasEscalation> <http://example.com/tts/escalation/ESC1> .
+<http://example.com/tts/ticket/T0010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasEscalation> <http://example.com/tts/escalation/ESC10> .
+<http://example.com/tts/ticket/T002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasEscalation> <http://example.com/tts/escalation/ESC2> .
+<http://example.com/tts/ticket/T003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasEscalation> <http://example.com/tts/escalation/ESC3> .
+<http://example.com/tts/ticket/T004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasEscalation> <http://example.com/tts/escalation/ESC4> .
+<http://example.com/tts/ticket/T005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasEscalation> <http://example.com/tts/escalation/ESC5> .
+<http://example.com/tts/ticket/T006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasEscalation> <http://example.com/tts/escalation/ESC6> .
+<http://example.com/tts/ticket/T007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasEscalation> <http://example.com/tts/escalation/ESC7> .
+<http://example.com/tts/ticket/T008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasEscalation> <http://example.com/tts/escalation/ESC8> .
+<http://example.com/tts/ticket/T009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasEscalation> <http://example.com/tts/escalation/ESC9> .
+<http://example.com/tts/servicenumber/SVC005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "96"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "50"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "46"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "86"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "45"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "45"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "86"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "40"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "50"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "3"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "96"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "40"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/areaCode> "46"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/customer/30123456789023> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789026> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789013> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789024> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789016> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789014> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789030> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789021> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789020> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789019> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789012> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789027> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789018> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789017> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789015> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789028> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789022> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789029> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/customer/30123456789025> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Customer> .
+<http://example.com/tts/escalation/ESC7> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/closeCode> "16"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC3> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/closeCode> "10"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC9> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/closeCode> "67"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC2> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/closeCode> "99"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC5> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/closeCode> "14"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC4> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/closeCode> "21"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/closeCode> "2"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC8> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/closeCode> "97"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC1> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/closeCode> "12"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC6> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/closeCode> "15"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP9> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasResponsibleTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/compensation/COMP1> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasResponsibleTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/compensation/COMP3> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasResponsibleTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/compensation/COMP2> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasResponsibleTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/compensation/COMP8> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasResponsibleTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/compensation/COMP10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasResponsibleTeam> <http://example.com/tts/team/TM02> .
+<http://example.com/tts/compensation/COMP4> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasResponsibleTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/compensation/COMP5> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasResponsibleTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/compensation/COMP6> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasResponsibleTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/compensation/COMP7> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasResponsibleTeam> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/team/TM01> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Team> .
+<http://example.com/tts/team/TM02> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Team> .
+<http://example.com/tts/team/TM03> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Team> .
+<http://example.com/tts/team/TM04> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Team> .
+<http://example.com/tts/ticket/T001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasStatus> <http://example.com/tts/status/ST1> .
+<http://example.com/tts/ticket/T0010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasStatus> <http://example.com/tts/status/ST2> .
+<http://example.com/tts/ticket/T002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasStatus> <http://example.com/tts/status/ST1> .
+<http://example.com/tts/ticket/T003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasStatus> <http://example.com/tts/status/ST3> .
+<http://example.com/tts/ticket/T004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasStatus> <http://example.com/tts/status/ST1> .
+<http://example.com/tts/ticket/T005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasStatus> <http://example.com/tts/status/ST1> .
+<http://example.com/tts/ticket/T006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasStatus> <http://example.com/tts/status/ST2> .
+<http://example.com/tts/ticket/T007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasStatus> <http://example.com/tts/status/ST1> .
+<http://example.com/tts/ticket/T008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasStatus> <http://example.com/tts/status/ST3> .
+<http://example.com/tts/ticket/T009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasStatus> <http://example.com/tts/status/ST1> .
+<http://example.com/tts/modem/Modem010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.10" .
+<http://example.com/tts/bras/BRAS002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 54.10.254.102" .
+<http://example.com/tts/modem/Modem001%20> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.1" .
+<http://example.com/tts/modem/Modem002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.2" .
+<http://example.com/tts/modem/Modem007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.7" .
+<http://example.com/tts/bras/BRAS005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 54.10.254.105" .
+<http://example.com/tts/modem/Modem004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.4" .
+<http://example.com/tts/modem/Modem009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.9" .
+<http://example.com/tts/modem/Modem019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.19" .
+<http://example.com/tts/bras/BRAS004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 54.10.254.104" .
+<http://example.com/tts/bras/BRAS009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 54.10.254.109" .
+<http://example.com/tts/bras/BRAS008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 54.10.254.108" .
+<http://example.com/tts/modem/Modem003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.3" .
+<http://example.com/tts/modem/Modem018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.18" .
+<http://example.com/tts/bras/BRAS006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 54.10.254.106" .
+<http://example.com/tts/modem/Modem015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.15" .
+<http://example.com/tts/modem/Modem012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.12" .
+<http://example.com/tts/modem/Modem008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.8" .
+<http://example.com/tts/modem/Modem016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.16" .
+<http://example.com/tts/bras/BRAS007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 54.10.254.107" .
+<http://example.com/tts/bras/BRAS011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 54.10.254.111" .
+<http://example.com/tts/modem/Modem005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.5" .
+<http://example.com/tts/modem/Modem020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.20" .
+<http://example.com/tts/modem/Modem013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.13" .
+<http://example.com/tts/modem/Modem011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.11" .
+<http://example.com/tts/bras/BRAS001%20> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 54.10.254.101" .
+<http://example.com/tts/modem/Modem014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.14" .
+<http://example.com/tts/modem/Modem017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.17" .
+<http://example.com/tts/bras/BRAS010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 54.10.254.110" .
+<http://example.com/tts/bras/BRAS003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 54.10.254.103" .
+<http://example.com/tts/modem/Modem006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/IP> " 31.10.2.6" .
+<http://example.com/tts/priority/PR1> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Priority> .
+<http://example.com/tts/priority/PR2> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Priority> .
+<http://example.com/tts/priority/PR3> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Priority> .
+<http://example.com/tts/agent/OUT299018> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299019> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299020> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299021> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299022> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299023> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299024> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299025> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299026> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299027> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299028> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299029> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299030> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299031> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299032> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299033> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299034> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299035> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/agent/OUT299036> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/SupportAgent> .
+<http://example.com/tts/ticket/T001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCompensation> <http://example.com/tts/compensation/COMP1> .
+<http://example.com/tts/ticket/T0010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCompensation> <http://example.com/tts/compensation/COMP10> .
+<http://example.com/tts/ticket/T002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCompensation> <http://example.com/tts/compensation/COMP2> .
+<http://example.com/tts/ticket/T003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCompensation> <http://example.com/tts/compensation/COMP3> .
+<http://example.com/tts/ticket/T004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCompensation> <http://example.com/tts/compensation/COMP4> .
+<http://example.com/tts/ticket/T005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCompensation> <http://example.com/tts/compensation/COMP5> .
+<http://example.com/tts/ticket/T006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCompensation> <http://example.com/tts/compensation/COMP6> .
+<http://example.com/tts/ticket/T007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCompensation> <http://example.com/tts/compensation/COMP7> .
+<http://example.com/tts/ticket/T008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCompensation> <http://example.com/tts/compensation/COMP8> .
+<http://example.com/tts/ticket/T009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCompensation> <http://example.com/tts/compensation/COMP9> .
+<http://example.com/tts/agent/OUT299030> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299030" .
+<http://example.com/tts/agent/OUT299024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299024" .
+<http://example.com/tts/agent/OUT299020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299020" .
+<http://example.com/tts/agent/OUT299029> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299029" .
+<http://example.com/tts/agent/OUT299027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299027" .
+<http://example.com/tts/agent/OUT299021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299021" .
+<http://example.com/tts/agent/OUT299031> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299031" .
+<http://example.com/tts/agent/OUT299023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299023" .
+<http://example.com/tts/agent/OUT299033> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299033" .
+<http://example.com/tts/agent/OUT299035> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299035" .
+<http://example.com/tts/agent/OUT299034> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299034" .
+<http://example.com/tts/agent/OUT299025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299025" .
+<http://example.com/tts/agent/OUT299032> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299032" .
+<http://example.com/tts/agent/OUT299036> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299036" .
+<http://example.com/tts/agent/OUT299028> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299028" .
+<http://example.com/tts/agent/OUT299019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299019" .
+<http://example.com/tts/agent/OUT299026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299026" .
+<http://example.com/tts/agent/OUT299022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299022" .
+<http://example.com/tts/agent/OUT299018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ID> "OUT299018" .
+<http://example.com/tts/ticket/T004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165601"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC3> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165600"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165601"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC5> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165600"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC4> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165601"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165597"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165600"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165598"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165597"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165600"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC1> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165600"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165600"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC9> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165597"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC2> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165601"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T0010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165598"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/escalation/ESC7> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/durationInSeconds> "165597"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/package/P02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Quota> "250"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/package/P08> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Quota> "470"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/package/P03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Quota> "360"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/package/P01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Quota> "140"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/package/P10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Quota> "690"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/package/P09> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Quota> "580"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/package/P06> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Quota> "250"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/package/P05> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Quota> "580"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/package/P07> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Quota> "360"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/package/P04> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Quota> "470"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/servicenumber/SVC001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem001%20> .
+<http://example.com/tts/servicenumber/SVC002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem002> .
+<http://example.com/tts/servicenumber/SVC003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem003> .
+<http://example.com/tts/servicenumber/SVC004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem004> .
+<http://example.com/tts/servicenumber/SVC005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem005> .
+<http://example.com/tts/servicenumber/SVC006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem006> .
+<http://example.com/tts/servicenumber/SVC007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem007> .
+<http://example.com/tts/servicenumber/SVC008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem008> .
+<http://example.com/tts/servicenumber/SVC009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem009> .
+<http://example.com/tts/servicenumber/SVC010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem010> .
+<http://example.com/tts/servicenumber/SVC011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem011> .
+<http://example.com/tts/servicenumber/SVC012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem012> .
+<http://example.com/tts/servicenumber/SVC013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem013> .
+<http://example.com/tts/servicenumber/SVC014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem014> .
+<http://example.com/tts/servicenumber/SVC015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem015> .
+<http://example.com/tts/servicenumber/SVC016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem016> .
+<http://example.com/tts/servicenumber/SVC017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem017> .
+<http://example.com/tts/servicenumber/SVC018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem018> .
+<http://example.com/tts/servicenumber/SVC019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem019> .
+<http://example.com/tts/servicenumber/SVC020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasModem> <http://example.com/tts/modem/Modem020> .
+<http://example.com/tts/modem/Modem013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:AD:01" .
+<http://example.com/tts/modem/Modem006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:DD:05" .
+<http://example.com/tts/modem/Modem005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:DD:04" .
+<http://example.com/tts/modem/Modem015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:AD:03" .
+<http://example.com/tts/bras/BRAS005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " 01:AA:BB:CC:DD:05" .
+<http://example.com/tts/modem/Modem011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:DD:1A" .
+<http://example.com/tts/modem/Modem019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:AD:07" .
+<http://example.com/tts/modem/Modem008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:DD:07" .
+<http://example.com/tts/bras/BRAS006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " 01:AA:BB:CC:DD:06" .
+<http://example.com/tts/modem/Modem014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:AD:02" .
+<http://example.com/tts/modem/Modem010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:DD:09" .
+<http://example.com/tts/bras/BRAS009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " 01:AA:BB:CC:DD:09" .
+<http://example.com/tts/modem/Modem012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:DD:2A" .
+<http://example.com/tts/modem/Modem007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:DD:06" .
+<http://example.com/tts/bras/BRAS003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " 01:AA:BB:CC:DD:03" .
+<http://example.com/tts/bras/BRAS010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " 01:AA:BB:CC:D1:01" .
+<http://example.com/tts/modem/Modem001%20> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:DD:EE " .
+<http://example.com/tts/bras/BRAS001%20> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " 01:AA:BB:CC:DD:01" .
+<http://example.com/tts/modem/Modem017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:AD:05" .
+<http://example.com/tts/modem/Modem016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:AD:04" .
+<http://example.com/tts/bras/BRAS007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " 01:AA:BB:CC:DD:07" .
+<http://example.com/tts/modem/Modem009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:DD:08" .
+<http://example.com/tts/modem/Modem002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:DD:01" .
+<http://example.com/tts/bras/BRAS002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " 01:AA:BB:CC:DD:02" .
+<http://example.com/tts/modem/Modem020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:AD:08" .
+<http://example.com/tts/modem/Modem018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:AD:06" .
+<http://example.com/tts/bras/BRAS011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " 01:AA:BB:CC:D1:02" .
+<http://example.com/tts/bras/BRAS004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " 01:AA:BB:CC:DD:04" .
+<http://example.com/tts/modem/Modem004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:DD:03" .
+<http://example.com/tts/bras/BRAS008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " 01:AA:BB:CC:DD:08" .
+<http://example.com/tts/modem/Modem003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/MacAddress> " BC:AA:BB:CC:DD:02" .
+<http://example.com/tts/compensation/COMP2> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/GigaByte> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP6> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/GigaByte> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP3> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/GigaByte> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP1> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/GigaByte> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/GigaByte> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP4> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/GigaByte> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP8> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/GigaByte> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP9> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/GigaByte> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP7> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/GigaByte> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP5> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/GigaByte> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ticketID> "T001"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T0010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ticketID> "T0010"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ticketID> "T002"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ticketID> "T003"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ticketID> "T004"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ticketID> "T005"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ticketID> "T006"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ticketID> "T007"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ticketID> "T008"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/ticketID> "T009"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/openTime> "2025-01-15T09:30:01"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T0010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/openTime> "2025-01-16T09:30:04"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/openTime> "2025-01-16T09:30:02"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/openTime> "2025-01-16T09:30:03"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/openTime> "2025-01-15T09:30:03"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/openTime> "2025-01-16T09:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/openTime> "2025-01-15T09:30:04"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/openTime> "2025-01-15T09:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/openTime> "2025-01-15T09:30:02"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/openTime> "2025-01-16T09:30:01"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC001> .
+<http://example.com/tts/ticket/T001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC001> .
+<http://example.com/tts/customer/30123456789013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC002> .
+<http://example.com/tts/ticket/T002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC002> .
+<http://example.com/tts/customer/30123456789014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC003> .
+<http://example.com/tts/ticket/T003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC003> .
+<http://example.com/tts/customer/30123456789015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC004> .
+<http://example.com/tts/ticket/T004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC004> .
+<http://example.com/tts/customer/30123456789016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC005> .
+<http://example.com/tts/ticket/T005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC005> .
+<http://example.com/tts/customer/30123456789017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC006> .
+<http://example.com/tts/ticket/T006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC006> .
+<http://example.com/tts/customer/30123456789018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC007> .
+<http://example.com/tts/ticket/T007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC007> .
+<http://example.com/tts/customer/30123456789019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC008> .
+<http://example.com/tts/ticket/T008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC008> .
+<http://example.com/tts/customer/30123456789020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC009> .
+<http://example.com/tts/ticket/T009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC009> .
+<http://example.com/tts/customer/30123456789021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC010> .
+<http://example.com/tts/ticket/T0010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC010> .
+<http://example.com/tts/customer/30123456789022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC011> .
+<http://example.com/tts/customer/30123456789023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC012> .
+<http://example.com/tts/customer/30123456789024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC013> .
+<http://example.com/tts/customer/30123456789025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC014> .
+<http://example.com/tts/customer/30123456789026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC015> .
+<http://example.com/tts/customer/30123456789027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC016> .
+<http://example.com/tts/customer/30123456789028> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC017> .
+<http://example.com/tts/customer/30123456789029> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC018> .
+<http://example.com/tts/customer/30123456789030> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC019> .
+<http://example.com/tts/customer/30123456789024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC020> .
+<http://example.com/tts/customer/30123456789025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC021> .
+<http://example.com/tts/customer/30123456789026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC022> .
+<http://example.com/tts/customer/30123456789027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasService> <http://example.com/tts/servicenumber/SVC023> .
+<http://example.com/tts/servicenumber/SVC020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Terminated" .
+<http://example.com/tts/servicenumber/SVC017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Suspended" .
+<http://example.com/tts/servicenumber/SVC013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Terminated" .
+<http://example.com/tts/servicenumber/SVC022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Suspended" .
+<http://example.com/tts/servicenumber/SVC016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Pending" .
+<http://example.com/tts/servicenumber/SVC005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Pending" .
+<http://example.com/tts/servicenumber/SVC014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/servicenumber/SVC011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/serviceStatus> "Active" .
+<http://example.com/tts/area/AR03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/city> "Agamy" .
+<http://example.com/tts/area/AR07> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/city> "Naser City" .
+<http://example.com/tts/area/AR10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/city> "Naser City" .
+<http://example.com/tts/area/AR04> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/city> "moqatam" .
+<http://example.com/tts/area/AR02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/city> "Borg AlArab" .
+<http://example.com/tts/area/AR01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/city> "Borg AlArab" .
+<http://example.com/tts/area/AR08> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/city> "Naser City" .
+<http://example.com/tts/area/AR06> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/city> "moqatam" .
+<http://example.com/tts/area/AR05> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/city> "moqatam" .
+<http://example.com/tts/area/AR09> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/city> "Naser City" .
+<http://example.com/tts/servicenumber/SVC001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT02> .
+<http://example.com/tts/servicenumber/SVC003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT03> .
+<http://example.com/tts/servicenumber/SVC004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT02> .
+<http://example.com/tts/servicenumber/SVC006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT03> .
+<http://example.com/tts/servicenumber/SVC007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT01> .
+<http://example.com/tts/servicenumber/SVC020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT02> .
+<http://example.com/tts/servicenumber/SVC021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT03> .
+<http://example.com/tts/servicenumber/SVC022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT02> .
+<http://example.com/tts/servicenumber/SVC023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasDSLType> <http://example.com/tts/dsltype/DT03> .
+<http://example.com/tts/dsltype/DT01> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLType> .
+<http://example.com/tts/dsltype/DT02> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLType> .
+<http://example.com/tts/dsltype/DT03> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/DSLType> .
+<http://example.com/tts/bras/BRAS001%20> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BRAS> .
+<http://example.com/tts/bras/BRAS002> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BRAS> .
+<http://example.com/tts/bras/BRAS003> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BRAS> .
+<http://example.com/tts/bras/BRAS004> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BRAS> .
+<http://example.com/tts/bras/BRAS005> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BRAS> .
+<http://example.com/tts/bras/BRAS006> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BRAS> .
+<http://example.com/tts/bras/BRAS007> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BRAS> .
+<http://example.com/tts/bras/BRAS008> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BRAS> .
+<http://example.com/tts/bras/BRAS009> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BRAS> .
+<http://example.com/tts/bras/BRAS010> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BRAS> .
+<http://example.com/tts/bras/BRAS011> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BRAS> .
+<http://example.com/tts/ticket/T001> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Ticket> .
+<http://example.com/tts/ticket/T0010> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Ticket> .
+<http://example.com/tts/ticket/T002> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Ticket> .
+<http://example.com/tts/ticket/T003> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Ticket> .
+<http://example.com/tts/ticket/T004> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Ticket> .
+<http://example.com/tts/ticket/T005> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Ticket> .
+<http://example.com/tts/ticket/T006> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Ticket> .
+<http://example.com/tts/ticket/T007> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Ticket> .
+<http://example.com/tts/ticket/T008> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Ticket> .
+<http://example.com/tts/ticket/T009> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Ticket> .
+<http://example.com/tts/escalation/ESC5> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/transferTime> "2025-01-15T09:30:02"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC3> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/transferTime> "2025-01-15T09:30:01"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/transferTime> "2025-01-16T09:30:04"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC1> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/transferTime> "2025-01-15T09:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC6> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/transferTime> "2025-01-16T09:30:02"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC4> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/transferTime> "2025-01-16T09:30:01"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC9> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/transferTime> "2025-01-15T09:30:04"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC8> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/transferTime> "2025-01-16T09:30:03"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC2> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/transferTime> "2025-01-16T09:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC7> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/transferTime> "2025-01-15T09:30:03"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/servicenumber/SVC001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS001%20> .
+<http://example.com/tts/servicenumber/SVC002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS002> .
+<http://example.com/tts/servicenumber/SVC003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS003> .
+<http://example.com/tts/servicenumber/SVC004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS004> .
+<http://example.com/tts/servicenumber/SVC005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS005> .
+<http://example.com/tts/servicenumber/SVC006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS006> .
+<http://example.com/tts/servicenumber/SVC007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS007> .
+<http://example.com/tts/servicenumber/SVC008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS008> .
+<http://example.com/tts/servicenumber/SVC009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS009> .
+<http://example.com/tts/servicenumber/SVC010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS010> .
+<http://example.com/tts/servicenumber/SVC011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS011> .
+<http://example.com/tts/servicenumber/SVC012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS001%20> .
+<http://example.com/tts/servicenumber/SVC013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS002> .
+<http://example.com/tts/servicenumber/SVC014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS003> .
+<http://example.com/tts/servicenumber/SVC015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS004> .
+<http://example.com/tts/servicenumber/SVC016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS005> .
+<http://example.com/tts/servicenumber/SVC017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS006> .
+<http://example.com/tts/servicenumber/SVC018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS007> .
+<http://example.com/tts/servicenumber/SVC019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS008> .
+<http://example.com/tts/servicenumber/SVC020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS009> .
+<http://example.com/tts/servicenumber/SVC021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS010> .
+<http://example.com/tts/servicenumber/SVC022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS011> .
+<http://example.com/tts/servicenumber/SVC023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servedBy> <http://example.com/tts/bras/BRAS010> .
+<http://example.com/tts/compensation/COMP1> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CompensationStatus> "Approved" .
+<http://example.com/tts/compensation/COMP9> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CompensationStatus> "Approved" .
+<http://example.com/tts/compensation/COMP8> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CompensationStatus> "Approved" .
+<http://example.com/tts/compensation/COMP2> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CompensationStatus> "Approved" .
+<http://example.com/tts/compensation/COMP3> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CompensationStatus> "Approved" .
+<http://example.com/tts/compensation/COMP7> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CompensationStatus> "Approved" .
+<http://example.com/tts/compensation/COMP10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CompensationStatus> "Approved" .
+<http://example.com/tts/compensation/COMP6> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CompensationStatus> "Approved" .
+<http://example.com/tts/compensation/COMP4> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CompensationStatus> "Approved" .
+<http://example.com/tts/compensation/COMP5> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CompensationStatus> "Approved" .
+<http://example.com/tts/bras/BRAS002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC002> .
+<http://example.com/tts/bras/BRAS005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC005> .
+<http://example.com/tts/bras/BRAS003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC014> .
+<http://example.com/tts/bras/BRAS008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC008> .
+<http://example.com/tts/bras/BRAS005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC016> .
+<http://example.com/tts/bras/BRAS006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC017> .
+<http://example.com/tts/bras/BRAS001%20> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC012> .
+<http://example.com/tts/bras/BRAS011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC011>,<http://example.com/tts/servicenumber/SVC022> .
+<http://example.com/tts/bras/BRAS010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC023>,<http://example.com/tts/servicenumber/SVC010> .
+<http://example.com/tts/bras/BRAS009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC009> .
+<http://example.com/tts/bras/BRAS007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC018> .
+<http://example.com/tts/bras/BRAS004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC015> .
+<http://example.com/tts/bras/BRAS007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC007> .
+<http://example.com/tts/bras/BRAS010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC021> .
+<http://example.com/tts/bras/BRAS002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC013> .
+<http://example.com/tts/bras/BRAS006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC006> .
+<http://example.com/tts/bras/BRAS001%20> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC001> .
+<http://example.com/tts/bras/BRAS003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC003> .
+<http://example.com/tts/bras/BRAS008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC019> .
+<http://example.com/tts/bras/BRAS009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC020> .
+<http://example.com/tts/bras/BRAS004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/servesService> <http://example.com/tts/servicenumber/SVC004> .
+<http://example.com/tts/agent/OUT299024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 9" .
+<http://example.com/tts/agent/OUT299036> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 21" .
+<http://example.com/tts/customer/30123456789029> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 20" .
+<http://example.com/tts/customer/30123456789016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 7" .
+<http://example.com/tts/agent/OUT299027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 12" .
+<http://example.com/tts/agent/OUT299034> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 19" .
+<http://example.com/tts/customer/30123456789017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 8" .
+<http://example.com/tts/customer/30123456789026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 17" .
+<http://example.com/tts/agent/OUT299028> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 13" .
+<http://example.com/tts/agent/OUT299022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 7" .
+<http://example.com/tts/agent/OUT299026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 11" .
+<http://example.com/tts/customer/30123456789028> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 19" .
+<http://example.com/tts/agent/OUT299032> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 17" .
+<http://example.com/tts/customer/30123456789018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 9" .
+<http://example.com/tts/customer/30123456789022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 13" .
+<http://example.com/tts/customer/30123456789013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 4" .
+<http://example.com/tts/agent/OUT299033> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 18" .
+<http://example.com/tts/customer/30123456789024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 15" .
+<http://example.com/tts/customer/30123456789015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 6" .
+<http://example.com/tts/agent/OUT299019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 4" .
+<http://example.com/tts/agent/OUT299025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 10" .
+<http://example.com/tts/agent/OUT299030> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 15" .
+<http://example.com/tts/agent/OUT299020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 5" .
+<http://example.com/tts/agent/OUT299018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 3" .
+<http://example.com/tts/customer/30123456789023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 14" .
+<http://example.com/tts/customer/30123456789021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 12" .
+<http://example.com/tts/customer/30123456789027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 18" .
+<http://example.com/tts/agent/OUT299023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 8" .
+<http://example.com/tts/customer/30123456789020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 11" .
+<http://example.com/tts/agent/OUT299031> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 16" .
+<http://example.com/tts/customer/30123456789019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 10" .
+<http://example.com/tts/customer/30123456789014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 5" .
+<http://example.com/tts/customer/30123456789012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 3" .
+<http://example.com/tts/agent/OUT299029> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 14" .
+<http://example.com/tts/customer/30123456789025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 16" .
+<http://example.com/tts/agent/OUT299035> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 20" .
+<http://example.com/tts/agent/OUT299021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 6" .
+<http://example.com/tts/customer/30123456789030> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/address> "s14 - block 10 - zone 21" .
+<http://example.com/tts/status/ST1> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Status> .
+<http://example.com/tts/status/ST2> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Status> .
+<http://example.com/tts/status/ST3> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Status> .
+<http://example.com/tts/status/ST4> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Status> .
+<http://example.com/tts/status/ST5> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Status> .
+<http://example.com/tts/escalation/ESC1> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/solvedTime> "2025-01-17T07:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC9> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/solvedTime> "2025-01-17T07:30:01"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC7> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/solvedTime> "2025-01-17T07:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC5> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/solvedTime> "2025-01-17T07:30:02"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC4> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/solvedTime> "2025-01-18T07:30:02"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/solvedTime> "2025-01-18T07:30:02"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC2> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/solvedTime> "2025-01-18T07:30:01"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/escalation/ESC3> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/solvedTime> "2025-01-17T07:30:01"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/bras/BRAS008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasArea> <http://example.com/tts/area/AR04> .
+<http://example.com/tts/bras/BRAS004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasArea> <http://example.com/tts/area/AR04> .
+<http://example.com/tts/bras/BRAS010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasArea> <http://example.com/tts/area/AR02> .
+<http://example.com/tts/bras/BRAS011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasArea> <http://example.com/tts/area/AR03> .
+<http://example.com/tts/bras/BRAS003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasArea> <http://example.com/tts/area/AR03> .
+<http://example.com/tts/bras/BRAS007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasArea> <http://example.com/tts/area/AR03> .
+<http://example.com/tts/bras/BRAS001%20> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasArea> <http://example.com/tts/area/AR01> .
+<http://example.com/tts/bras/BRAS002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasArea> <http://example.com/tts/area/AR02> .
+<http://example.com/tts/bras/BRAS009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasArea> <http://example.com/tts/area/AR01> .
+<http://example.com/tts/bras/BRAS005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasArea> <http://example.com/tts/area/AR01> .
+<http://example.com/tts/bras/BRAS006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasArea> <http://example.com/tts/area/AR02> .
+<http://example.com/tts/compensation/COMP1> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Compensation> .
+<http://example.com/tts/compensation/COMP10> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Compensation> .
+<http://example.com/tts/compensation/COMP2> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Compensation> .
+<http://example.com/tts/compensation/COMP3> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Compensation> .
+<http://example.com/tts/compensation/COMP4> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Compensation> .
+<http://example.com/tts/compensation/COMP5> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Compensation> .
+<http://example.com/tts/compensation/COMP6> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Compensation> .
+<http://example.com/tts/compensation/COMP7> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Compensation> .
+<http://example.com/tts/compensation/COMP8> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Compensation> .
+<http://example.com/tts/compensation/COMP9> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Compensation> .
+<http://example.com/tts/customer/30123456789025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Government" .
+<http://example.com/tts/customer/30123456789024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Government" .
+<http://example.com/tts/customer/30123456789018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Business" .
+<http://example.com/tts/customer/30123456789021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Corporate" .
+<http://example.com/tts/customer/30123456789023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Government" .
+<http://example.com/tts/customer/30123456789022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Corporate" .
+<http://example.com/tts/customer/30123456789016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Residential" .
+<http://example.com/tts/customer/30123456789012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Residential" .
+<http://example.com/tts/customer/30123456789014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Residential" .
+<http://example.com/tts/customer/30123456789029> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Residential" .
+<http://example.com/tts/customer/30123456789019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Business" .
+<http://example.com/tts/customer/30123456789020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Business" .
+<http://example.com/tts/customer/30123456789027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Residential" .
+<http://example.com/tts/customer/30123456789026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Residential" .
+<http://example.com/tts/customer/30123456789030> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Residential" .
+<http://example.com/tts/customer/30123456789013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Residential" .
+<http://example.com/tts/customer/30123456789028> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Residential" .
+<http://example.com/tts/customer/30123456789017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Residential" .
+<http://example.com/tts/customer/30123456789015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/customerType> "Residential" .
+<http://example.com/tts/ticket/T001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CloseTime> "2025-01-17T07:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CloseTime> "2025-01-17T07:30:02"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CloseTime> "2025-01-17T07:30:01"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CloseTime> "2025-01-17T07:30:01"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CloseTime> "2025-01-17T07:30:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CloseTime> "2025-01-18T07:30:01"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T0010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CloseTime> "2025-01-18T07:30:02"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/ticket/T004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/CloseTime> "2025-01-18T07:30:02"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/category/CAT03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/usageLimit> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/category/CAT04> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/usageLimit> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/category/CAT02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/usageLimit> "5"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/category/CAT01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/usageLimit> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/ticket/T001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPriority> <http://example.com/tts/priority/PR3> .
+<http://example.com/tts/ticket/T0010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPriority> <http://example.com/tts/priority/PR1> .
+<http://example.com/tts/ticket/T002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPriority> <http://example.com/tts/priority/PR2> .
+<http://example.com/tts/ticket/T003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPriority> <http://example.com/tts/priority/PR3> .
+<http://example.com/tts/ticket/T004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPriority> <http://example.com/tts/priority/PR3> .
+<http://example.com/tts/ticket/T005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPriority> <http://example.com/tts/priority/PR1> .
+<http://example.com/tts/ticket/T006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPriority> <http://example.com/tts/priority/PR1> .
+<http://example.com/tts/ticket/T007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPriority> <http://example.com/tts/priority/PR2> .
+<http://example.com/tts/ticket/T008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPriority> <http://example.com/tts/priority/PR3> .
+<http://example.com/tts/ticket/T009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPriority> <http://example.com/tts/priority/PR2> .
+<http://example.com/tts/compensation/COMP2> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Validity> "30"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Validity> "30"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP1> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Validity> "30"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP4> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Validity> "30"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP6> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Validity> "30"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP8> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Validity> "30"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP5> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Validity> "30"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP9> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Validity> "30"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP3> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Validity> "30"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP7> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Validity> "30"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP1> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Amount> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP5> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Amount> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP6> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Amount> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP4> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Amount> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP7> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Amount> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP8> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Amount> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP9> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Amount> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP3> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Amount> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP2> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Amount> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/compensation/COMP10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Amount> "4"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://example.com/tts/manufacturer/M01> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Manufacturer> .
+<http://example.com/tts/manufacturer/M02> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Manufacturer> .
+<http://example.com/tts/manufacturer/M03> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Manufacturer> .
+<http://example.com/tts/category/CAT01> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Category> .
+<http://example.com/tts/category/CAT02> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Category> .
+<http://example.com/tts/category/CAT03> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Category> .
+<http://example.com/tts/category/CAT04> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Category> .
+<http://example.com/tts/agent/OUT299032> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-29T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-18T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-28T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-26T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-29T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789028> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-28T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-15T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789030> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-30T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-17T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-25T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-30T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-23T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-16T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-21T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299030> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-27T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-22T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-20T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-16T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-24T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299034> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-30T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-15T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-21T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299031> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-28T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-23T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299035> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-25T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-27T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-19T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-19T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299033> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-30T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-20T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-18T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299029> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-26T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789029> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-29T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299028> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-25T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299036> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-26T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/agent/OUT299025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-22T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-17T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/customer/30123456789021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/BirthDate> "1990-05-24T00:00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<http://example.com/tts/servicenumber/SVC001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P01> .
+<http://example.com/tts/servicenumber/SVC002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P01> .
+<http://example.com/tts/servicenumber/SVC003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P02> .
+<http://example.com/tts/servicenumber/SVC004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P02> .
+<http://example.com/tts/servicenumber/SVC005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P01> .
+<http://example.com/tts/servicenumber/SVC006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P03> .
+<http://example.com/tts/servicenumber/SVC007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P03> .
+<http://example.com/tts/servicenumber/SVC008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P04> .
+<http://example.com/tts/servicenumber/SVC009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P01> .
+<http://example.com/tts/servicenumber/SVC010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P02> .
+<http://example.com/tts/servicenumber/SVC011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P01> .
+<http://example.com/tts/servicenumber/SVC012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P01> .
+<http://example.com/tts/servicenumber/SVC013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P02> .
+<http://example.com/tts/servicenumber/SVC014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P02> .
+<http://example.com/tts/servicenumber/SVC015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P01> .
+<http://example.com/tts/servicenumber/SVC016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P03> .
+<http://example.com/tts/servicenumber/SVC017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P03> .
+<http://example.com/tts/servicenumber/SVC018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P04> .
+<http://example.com/tts/servicenumber/SVC019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P01> .
+<http://example.com/tts/servicenumber/SVC020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P02> .
+<http://example.com/tts/servicenumber/SVC021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P01> .
+<http://example.com/tts/servicenumber/SVC022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P01> .
+<http://example.com/tts/servicenumber/SVC023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasPackage> <http://example.com/tts/package/P02> .
+<http://example.com/tts/team/TM01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasAgent> <http://example.com/tts/agent/OUT299023> .
+<http://example.com/tts/team/TM03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasAgent> <http://example.com/tts/agent/OUT299036> .
+<http://example.com/tts/team/TM01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasAgent> <http://example.com/tts/agent/OUT299018>,<http://example.com/tts/agent/OUT299024>,<http://example.com/tts/agent/OUT299019>,<http://example.com/tts/agent/OUT299020>,<http://example.com/tts/agent/OUT299025> .
+<http://example.com/tts/team/TM03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasAgent> <http://example.com/tts/agent/OUT299034>,<http://example.com/tts/agent/OUT299035> .
+<http://example.com/tts/team/TM02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasAgent> <http://example.com/tts/agent/OUT299030>,<http://example.com/tts/agent/OUT299029> .
+<http://example.com/tts/team/TM01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasAgent> <http://example.com/tts/agent/OUT299027>,<http://example.com/tts/agent/OUT299021>,<http://example.com/tts/agent/OUT299022> .
+<http://example.com/tts/team/TM02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasAgent> <http://example.com/tts/agent/OUT299032>,<http://example.com/tts/agent/OUT299033> .
+<http://example.com/tts/team/TM01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasAgent> <http://example.com/tts/agent/OUT299028>,<http://example.com/tts/agent/OUT299026> .
+<http://example.com/tts/team/TM02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasAgent> <http://example.com/tts/agent/OUT299031> .
+<http://example.com/tts/area/AR01> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Area> .
+<http://example.com/tts/area/AR02> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Area> .
+<http://example.com/tts/area/AR03> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Area> .
+<http://example.com/tts/area/AR04> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Area> .
+<http://example.com/tts/area/AR05> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Area> .
+<http://example.com/tts/area/AR06> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Area> .
+<http://example.com/tts/area/AR07> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Area> .
+<http://example.com/tts/area/AR08> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Area> .
+<http://example.com/tts/area/AR09> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Area> .
+<http://example.com/tts/area/AR10> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Area> .
+<http://example.com/tts/customer/30123456789019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789019" .
+<http://example.com/tts/agent/OUT299035> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789048" .
+<http://example.com/tts/agent/OUT299028> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789041" .
+<http://example.com/tts/customer/30123456789018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789018" .
+<http://example.com/tts/customer/30123456789016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789016" .
+<http://example.com/tts/customer/30123456789022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789022" .
+<http://example.com/tts/customer/30123456789014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789014" .
+<http://example.com/tts/customer/30123456789024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789024" .
+<http://example.com/tts/agent/OUT299019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789032" .
+<http://example.com/tts/agent/OUT299024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789037" .
+<http://example.com/tts/agent/OUT299018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789031" .
+<http://example.com/tts/agent/OUT299032> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789045" .
+<http://example.com/tts/agent/OUT299025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789038" .
+<http://example.com/tts/agent/OUT299021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789034" .
+<http://example.com/tts/agent/OUT299026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789039" .
+<http://example.com/tts/customer/30123456789021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789021" .
+<http://example.com/tts/customer/30123456789017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789017" .
+<http://example.com/tts/agent/OUT299023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789036" .
+<http://example.com/tts/customer/30123456789020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789020" .
+<http://example.com/tts/customer/30123456789012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789012" .
+<http://example.com/tts/customer/30123456789029> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789029" .
+<http://example.com/tts/customer/30123456789023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789023" .
+<http://example.com/tts/customer/30123456789030> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789030" .
+<http://example.com/tts/customer/30123456789028> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789028" .
+<http://example.com/tts/agent/OUT299030> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789043" .
+<http://example.com/tts/agent/OUT299036> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789049" .
+<http://example.com/tts/agent/OUT299029> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789042" .
+<http://example.com/tts/customer/30123456789025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789025" .
+<http://example.com/tts/customer/30123456789027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789027" .
+<http://example.com/tts/agent/OUT299031> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789044" .
+<http://example.com/tts/agent/OUT299034> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789047" .
+<http://example.com/tts/customer/30123456789026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789026" .
+<http://example.com/tts/customer/30123456789015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789015" .
+<http://example.com/tts/agent/OUT299027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789040" .
+<http://example.com/tts/agent/OUT299033> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789046" .
+<http://example.com/tts/agent/OUT299022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789035" .
+<http://example.com/tts/agent/OUT299020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789033" .
+<http://example.com/tts/customer/30123456789013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/NationalID> "30123456789013" .
+<http://example.com/tts/servicenumber/SVC001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789012> .
+<http://example.com/tts/servicenumber/SVC002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789013> .
+<http://example.com/tts/servicenumber/SVC003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789014> .
+<http://example.com/tts/servicenumber/SVC004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789015> .
+<http://example.com/tts/servicenumber/SVC005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789016> .
+<http://example.com/tts/servicenumber/SVC006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789017> .
+<http://example.com/tts/servicenumber/SVC007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789018> .
+<http://example.com/tts/servicenumber/SVC008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789019> .
+<http://example.com/tts/servicenumber/SVC009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789020> .
+<http://example.com/tts/servicenumber/SVC010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789021> .
+<http://example.com/tts/servicenumber/SVC011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789022> .
+<http://example.com/tts/servicenumber/SVC012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789023> .
+<http://example.com/tts/servicenumber/SVC013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789024> .
+<http://example.com/tts/servicenumber/SVC014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789025> .
+<http://example.com/tts/servicenumber/SVC015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789026> .
+<http://example.com/tts/servicenumber/SVC016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789027> .
+<http://example.com/tts/servicenumber/SVC017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789028> .
+<http://example.com/tts/servicenumber/SVC018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789029> .
+<http://example.com/tts/servicenumber/SVC019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789030> .
+<http://example.com/tts/servicenumber/SVC020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789024> .
+<http://example.com/tts/servicenumber/SVC021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789025> .
+<http://example.com/tts/servicenumber/SVC022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789026> .
+<http://example.com/tts/servicenumber/SVC023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasServiceNumber> <http://example.com/tts/customer/30123456789027> .
+<http://example.com/tts/package/P09> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "mega speed 580" .
+<http://example.com/tts/status/ST2> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Closed" .
+<http://example.com/tts/category/CAT04> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Instability Case" .
+<http://example.com/tts/customer/30123456789027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Sara Mohamed Ahmed Ali" .
+<http://example.com/tts/customer/30123456789018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hamada Eiad gabAllah Mohsen" .
+<http://example.com/tts/agent/OUT299022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hassan Heseen Hasaneen " .
+<http://example.com/tts/category/CAT03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Down Case" .
+<http://example.com/tts/customer/30123456789013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Sara Mohamed Ahmed Ali" .
+<http://example.com/tts/ticket/T003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Slownees" .
+<http://example.com/tts/ticket/T004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Bad Line Quality" .
+<http://example.com/tts/dsltype/DT01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "ADSL" .
+<http://example.com/tts/agent/OUT299034> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Aliaa Hessen Mahmous" .
+<http://example.com/tts/customer/30123456789022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Mohamed ahmed mahmoud " .
+<http://example.com/tts/status/ST5> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Waiting for cusomer" .
+<http://example.com/tts/manufacturer/M01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Huawei" .
+<http://example.com/tts/agent/OUT299033> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Sara Mohamed Ahmed Ali" .
+<http://example.com/tts/customer/30123456789020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Sara Mohamed Ahmed Ali" .
+<http://example.com/tts/ticket/T002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Data And Voice Down" .
+<http://example.com/tts/team/TM04> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "MCU" .
+<http://example.com/tts/package/P06> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "mega speed 250" .
+<http://example.com/tts/agent/OUT299029> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hassan Heseen Hasaneen " .
+<http://example.com/tts/customer/30123456789014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Aliaa Hessen Mahmous" .
+<http://example.com/tts/agent/OUT299028> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Mohamed ahmed mahmoud " .
+<http://example.com/tts/team/TM03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "SLS" .
+<http://example.com/tts/package/P02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "super speed 250" .
+<http://example.com/tts/package/P07> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "mega speed 360" .
+<http://example.com/tts/agent/OUT299032> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Mina Hawarei Sadky Harby" .
+<http://example.com/tts/status/ST3> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Pending" .
+<http://example.com/tts/agent/OUT299026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Sara Mohamed Ahmed Ali" .
+<http://example.com/tts/package/P08> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "mega speed 470" .
+<http://example.com/tts/customer/30123456789024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hasneen Mohamed Salah Ali" .
+<http://example.com/tts/ticket/T009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Billing complaint" .
+<http://example.com/tts/package/P10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "mega speed 690" .
+<http://example.com/tts/customer/30123456789026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Mina Hawarei Sadky Harby" .
+<http://example.com/tts/customer/30123456789012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Mina Hawarei Sadky Harby" .
+<http://example.com/tts/customer/30123456789023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hassan Heseen Hasaneen " .
+<http://example.com/tts/manufacturer/M02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "ZTE" .
+<http://example.com/tts/package/P05> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "super speed 580" .
+<http://example.com/tts/ticket/T001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Data Down" .
+<http://example.com/tts/agent/OUT299030> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hasneen Mohamed Salah Ali" .
+<http://example.com/tts/ticket/T005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Physical Intability" .
+<http://example.com/tts/priority/PR3> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "High" .
+<http://example.com/tts/agent/OUT299036> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hassan Heseen Hasaneen " .
+<http://example.com/tts/agent/OUT299025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Mina Hawarei Sadky Harby" .
+<http://example.com/tts/customer/30123456789015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Mohamed ahmed mahmoud " .
+<http://example.com/tts/agent/OUT299024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hamada Eiad gabAllah Mohsen" .
+<http://example.com/tts/agent/OUT299023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hasneen Mohamed Salah Ali" .
+<http://example.com/tts/priority/PR2> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Medium" .
+<http://example.com/tts/priority/PR1> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Low" .
+<http://example.com/tts/package/P01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "super speed 140" .
+<http://example.com/tts/category/CAT01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Down Case" .
+<http://example.com/tts/agent/OUT299031> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hamada Eiad gabAllah Mohsen" .
+<http://example.com/tts/dsltype/DT03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "MSAN" .
+<http://example.com/tts/ticket/T006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Router issue" .
+<http://example.com/tts/agent/OUT299019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Sara Mohamed Ahmed Ali" .
+<http://example.com/tts/customer/30123456789021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Aliaa Hessen Mahmous" .
+<http://example.com/tts/package/P03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "super speed 360" .
+<http://example.com/tts/customer/30123456789025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hamada Eiad gabAllah Mohsen" .
+<http://example.com/tts/agent/OUT299020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Aliaa Hessen Mahmous" .
+<http://example.com/tts/agent/OUT299035> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Mohamed ahmed mahmoud " .
+<http://example.com/tts/manufacturer/M03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Nokia" .
+<http://example.com/tts/agent/OUT299027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Aliaa Hessen Mahmous" .
+<http://example.com/tts/customer/30123456789030> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hassan Heseen Hasaneen " .
+<http://example.com/tts/ticket/T008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Weekend slow" .
+<http://example.com/tts/dsltype/DT02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "FTTH" .
+<http://example.com/tts/customer/30123456789028> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Aliaa Hessen Mahmous" .
+<http://example.com/tts/agent/OUT299018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Mina Hawarei Sadky Harby" .
+<http://example.com/tts/team/TM01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "IU" .
+<http://example.com/tts/customer/30123456789016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hassan Heseen Hasaneen " .
+<http://example.com/tts/team/TM02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "NOC" .
+<http://example.com/tts/status/ST1> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Open" .
+<http://example.com/tts/status/ST4> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "waiting for IT" .
+<http://example.com/tts/ticket/T0010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Service relocation" .
+<http://example.com/tts/customer/30123456789019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Mina Hawarei Sadky Harby" .
+<http://example.com/tts/customer/30123456789029> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Mohamed ahmed mahmoud " .
+<http://example.com/tts/agent/OUT299021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Mohamed ahmed mahmoud " .
+<http://example.com/tts/ticket/T007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Upgrade to FTTH" .
+<http://example.com/tts/customer/30123456789017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Hasneen Mohamed Salah Ali" .
+<http://example.com/tts/package/P04> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "super speed 470" .
+<http://example.com/tts/category/CAT02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Name> "Instability Case" .
+<http://example.com/tts/bras/BRAS011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/bras/BRAS010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M02> .
+<http://example.com/tts/bras/BRAS009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/modem/Modem009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/bras/BRAS008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M03> .
+<http://example.com/tts/modem/Modem013> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/modem/Modem019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M02> .
+<http://example.com/tts/modem/Modem008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M03> .
+<http://example.com/tts/modem/Modem017> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/bras/BRAS004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M03> .
+<http://example.com/tts/modem/Modem006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M02> .
+<http://example.com/tts/bras/BRAS002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M02> .
+<http://example.com/tts/modem/Modem007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/bras/BRAS006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M02> .
+<http://example.com/tts/modem/Modem012> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M03> .
+<http://example.com/tts/bras/BRAS003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/modem/Modem020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/modem/Modem010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M02> .
+<http://example.com/tts/modem/Modem014> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M02> .
+<http://example.com/tts/modem/Modem005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/modem/Modem015> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/modem/Modem002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M02> .
+<http://example.com/tts/modem/Modem004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M03> .
+<http://example.com/tts/modem/Modem011> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/bras/BRAS005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/modem/Modem001%20> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/modem/Modem018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/bras/BRAS007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/modem/Modem003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/modem/Modem016> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M03> .
+<http://example.com/tts/bras/BRAS001%20> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/manufacturedBy> <http://example.com/tts/manufacturer/M01> .
+<http://example.com/tts/area/AR05> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/AreaName> "moqatam02" .
+<http://example.com/tts/area/AR04> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/AreaName> "moqatam01" .
+<http://example.com/tts/area/AR01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/AreaName> "new_Borg_AlArab" .
+<http://example.com/tts/area/AR03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/AreaName> "k21" .
+<http://example.com/tts/area/AR02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/AreaName> "Borg AalArab alqadim" .
+<http://example.com/tts/area/AR10> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/AreaName> "naser_City04" .
+<http://example.com/tts/area/AR09> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/AreaName> "naser_City03" .
+<http://example.com/tts/area/AR08> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/AreaName> "naser_City02" .
+<http://example.com/tts/area/AR06> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/AreaName> "moqatam03" .
+<http://example.com/tts/area/AR07> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/AreaName> "naser_City01" .
+<http://example.com/tts/escalation/ESC1> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Escalation> .
+<http://example.com/tts/escalation/ESC10> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Escalation> .
+<http://example.com/tts/escalation/ESC2> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Escalation> .
+<http://example.com/tts/escalation/ESC3> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Escalation> .
+<http://example.com/tts/escalation/ESC4> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Escalation> .
+<http://example.com/tts/escalation/ESC5> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Escalation> .
+<http://example.com/tts/escalation/ESC6> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Escalation> .
+<http://example.com/tts/escalation/ESC7> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Escalation> .
+<http://example.com/tts/escalation/ESC8> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Escalation> .
+<http://example.com/tts/escalation/ESC9> a <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/Escalation> .
+<http://example.com/tts/ticket/T001> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCategory> <http://example.com/tts/category/CAT01> .
+<http://example.com/tts/ticket/T0010> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCategory> <http://example.com/tts/category/CAT01> .
+<http://example.com/tts/ticket/T002> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCategory> <http://example.com/tts/category/CAT02> .
+<http://example.com/tts/ticket/T003> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCategory> <http://example.com/tts/category/CAT02> .
+<http://example.com/tts/ticket/T004> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCategory> <http://example.com/tts/category/CAT01> .
+<http://example.com/tts/ticket/T005> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCategory> <http://example.com/tts/category/CAT02> .
+<http://example.com/tts/ticket/T006> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCategory> <http://example.com/tts/category/CAT02> .
+<http://example.com/tts/ticket/T007> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCategory> <http://example.com/tts/category/CAT01> .
+<http://example.com/tts/ticket/T008> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCategory> <http://example.com/tts/category/CAT02> .
+<http://example.com/tts/ticket/T009> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasCategory> <http://example.com/tts/category/CAT03> .
+<http://example.com/tts/category/CAT03> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasTicket> <http://example.com/tts/ticket/T009> .
+<http://example.com/tts/category/CAT02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasTicket> <http://example.com/tts/ticket/T005> .
+<http://example.com/tts/category/CAT01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasTicket> <http://example.com/tts/ticket/T0010>,<http://example.com/tts/ticket/T004> .
+<http://example.com/tts/category/CAT02> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasTicket> <http://example.com/tts/ticket/T002>,<http://example.com/tts/ticket/T006>,<http://example.com/tts/ticket/T003>,<http://example.com/tts/ticket/T008> .
+<http://example.com/tts/category/CAT01> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/hasTicket> <http://example.com/tts/ticket/T001>,<http://example.com/tts/ticket/T007> .
+<http://example.com/tts/agent/OUT299028> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/agent/OUT299030> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM02> .
+<http://example.com/tts/agent/OUT299035> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM03> .
+<http://example.com/tts/agent/OUT299031> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM02> .
+<http://example.com/tts/agent/OUT299025> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/agent/OUT299023> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/agent/OUT299018> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/agent/OUT299029> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM02> .
+<http://example.com/tts/agent/OUT299020> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/agent/OUT299034> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM03> .
+<http://example.com/tts/agent/OUT299032> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM02> .
+<http://example.com/tts/agent/OUT299019> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/agent/OUT299026> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/agent/OUT299021> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/agent/OUT299036> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM03> .
+<http://example.com/tts/agent/OUT299033> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM02> .
+<http://example.com/tts/agent/OUT299024> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/agent/OUT299027> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM01> .
+<http://example.com/tts/agent/OUT299022> <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/memberOf> <http://example.com/tts/team/TM01> .

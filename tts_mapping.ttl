@@ -1,0 +1,627 @@
+@base <http://example.com/base/> .
+@prefix rr:   <http://www.w3.org/ns/r2rml#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix tts:  <http://www.semanticweb.org/minah/ontologies/2025/11/TTS/> .
+@prefix ex:   <http://example.com/tts/> .
+@prefix d2rq: <http://www.wiwiss.fu-berlin.de/suhl/bizer/D2RQ/0.1#> .
+@prefix jdbc: <http://d2rq.org/terms/jdbc/> .
+
+# ===============================================================
+# اتصال قاعدة البيانات PostgreSQL
+# ===============================================================
+<#Database>
+    a d2rq:Database;
+    d2rq:jdbcDriver "org.postgresql.Driver";
+    d2rq:jdbcDSN "jdbc:postgresql://localhost:5432/KGraph_TTS";
+    d2rq:jdbcUser "postgres";
+    d2rq:jdbcPassword "9011";
+    d2rq:resultSizeLimit 1000000;
+    jdbc:defaultColumnType "varchar".
+
+# ===============================================================
+# 1. Area Mapping
+# ===============================================================
+<#TriplesMap_Area>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT areaid, areaname, city, governorate FROM area ORDER BY areaid"
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/area/{areaid}";
+        rr:class tts:Area
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:AreaName;
+        rr:objectMap [ rr:column "areaname"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:city;
+        rr:objectMap [ rr:column "city"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Governorate;
+        rr:objectMap [ rr:column "governorate"; rr:datatype xsd:string ]
+    ].
+
+# ===============================================================
+# 2. Manufacturer Mapping
+# ===============================================================
+<#TriplesMap_Manufacturer>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT manufacturerid, manufacturername FROM manufacturer ORDER BY manufacturerid"
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/manufacturer/{manufacturerid}";
+        rr:class tts:Manufacturer
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Name;
+        rr:objectMap [ rr:column "manufacturername"; rr:datatype xsd:string ]
+    ].
+
+# ===============================================================
+# 3. Package Mapping
+# ===============================================================
+<#TriplesMap_Package>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT packageid, packagename, packageprice::float AS packageprice, packagequota::int AS packagequota FROM package ORDER BY packageid"
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/package/{packageid}";
+        rr:class tts:Package
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Name;
+        rr:objectMap [ rr:column "packagename"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Price;
+        rr:objectMap [ rr:column "packageprice"; rr:datatype xsd:float ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Quota;
+        rr:objectMap [ rr:column "packagequota"; rr:datatype xsd:integer ]
+    ].
+
+# ===============================================================
+# 4. DSLType Mapping
+# ===============================================================
+<#TriplesMap_DSLType>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT dsltypeid, dsltypename FROM dsltype ORDER BY dsltypeid"
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/dsltype/{dsltypeid}";
+        rr:class tts:DSLType
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Name;
+        rr:objectMap [ rr:column "dsltypename"; rr:datatype xsd:string ]
+    ].
+
+# ===============================================================
+# 5. Team Mapping
+# ===============================================================
+<#TriplesMap_Team>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT teamid, teamname FROM team ORDER BY teamid"
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/team/{teamid}";
+        rr:class tts:Team
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Name;
+        rr:objectMap [ rr:column "teamname"; rr:datatype xsd:string ]
+    ].
+
+# ===============================================================
+# 6. Priority Mapping
+# ===============================================================
+<#TriplesMap_Priority>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT priorityid, prioritylevel FROM priority ORDER BY priorityid"
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/priority/{priorityid}";
+        rr:class tts:Priority
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Name;
+        rr:objectMap [ rr:column "prioritylevel"; rr:datatype xsd:string ]
+    ].
+
+# ===============================================================
+# 7. Status Mapping
+# ===============================================================
+<#TriplesMap_Status>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT statusid, statusname FROM status ORDER BY statusid"
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/status/{statusid}";
+        rr:class tts:Status
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Name;
+        rr:objectMap [ rr:column "statusname"; rr:datatype xsd:string ]
+    ].
+
+# ===============================================================
+# 8. Category Mapping
+# ===============================================================
+<#TriplesMap_Category>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT categoryid, categoryname, usagelimit::int AS usagelimit FROM category ORDER BY categoryid"
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/category/{categoryid}";
+        rr:class tts:Category
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Name;
+        rr:objectMap [ rr:column "categoryname"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:usageLimit;
+        rr:objectMap [ rr:column "usagelimit"; rr:datatype xsd:integer ]
+    ].
+
+# ===============================================================
+# 9. Modem Mapping
+# ===============================================================
+<#TriplesMap_Modem>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT id, ip, mac, model, manufacturerid FROM modem ORDER BY id"
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/modem/{id}";
+        rr:class tts:Modem
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:IP;
+        rr:objectMap [ rr:column "ip"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:MacAddress;
+        rr:objectMap [ rr:column "mac"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Model;
+        rr:objectMap [ rr:column "model"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:manufacturedBy;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Manufacturer>;
+            rr:joinCondition [ rr:child "manufacturerid"; rr:parent "manufacturerid" ]
+        ]
+    ].
+
+# ===============================================================
+# 10. BRAS Mapping
+# ===============================================================
+<#TriplesMap_BRAS>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT id, ip, mac, model, manufacturerid, areaid FROM bras ORDER BY id"
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/bras/{id}";
+        rr:class tts:BRAS
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:IP;
+        rr:objectMap [ rr:column "ip"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:MacAddress;
+        rr:objectMap [ rr:column "mac"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Model;
+        rr:objectMap [ rr:column "model"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:manufacturedBy;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Manufacturer>;
+            rr:joinCondition [ rr:child "manufacturerid"; rr:parent "manufacturerid" ]
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasArea;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Area>;
+            rr:joinCondition [ rr:child "areaid"; rr:parent "areaid" ]
+        ]
+    ].
+
+# ===============================================================
+# 11. Customers Mapping
+# ===============================================================
+<#TriplesMap_Customers>
+    rr:logicalTable [
+        rr:sqlQuery """
+            SELECT 
+                nationalid, name, address, customertype, cstid,
+                to_char(birthdate::timestamp, 'YYYY-MM-DD"T"HH24:MI:SS') AS birthdate_ts
+            FROM customers WHERE birthdate IS NOT NULL ORDER BY nationalid
+        """
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/customer/{nationalid}";
+        rr:class tts:Customer
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:NationalID;
+        rr:objectMap [ rr:column "nationalid"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Name;
+        rr:objectMap [ rr:column "name"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:BirthDate;
+        rr:objectMap [ rr:column "birthdate_ts"; rr:datatype xsd:dateTime ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:address;
+        rr:objectMap [ rr:column "address"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:customerType;
+        rr:objectMap [ rr:column "customertype"; rr:datatype xsd:string ]
+    ].
+
+# ===============================================================
+# 12. SupportAgent Mapping
+# ===============================================================
+<#TriplesMap_SupportAgent>
+    rr:logicalTable [
+        rr:sqlQuery """
+             SELECT 
+                agentid, 
+                nationalid, 
+                name, 
+                address, 
+                agentid AS agent_code_id,
+                teamid,
+                to_char(birthdate::timestamp, 'YYYY-MM-DD"T"HH24:MI:SS') AS birthdate_ts
+            FROM supportagent 
+            WHERE birthdate IS NOT NULL 
+            ORDER BY agentid
+        """
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/agent/{agentid}";
+        rr:class tts:SupportAgent
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:NationalID;
+        rr:objectMap [ rr:column "nationalid"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Name;
+        rr:objectMap [ rr:column "name"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:BirthDate;
+        rr:objectMap [ rr:column "birthdate_ts"; rr:datatype xsd:dateTime ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:address;
+        rr:objectMap [ rr:column "address"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:ID;
+        rr:objectMap [ rr:column "agent_code_id"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:memberOf;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Team>;
+            rr:joinCondition [ rr:child "teamid"; rr:parent "teamid" ]
+        ]
+    ].
+
+# ===============================================================
+# 13. ServiceNumber Mapping 
+# ===============================================================
+<#TriplesMap_ServiceNumber>
+    rr:logicalTable [
+        rr:sqlQuery """
+            SELECT 
+                servicenumberid, dslnumber::int AS dslnumber, areacode::int AS areacode, 
+                servicestatus, cstid, packageid, dsltypeid, modemid, brasid
+            FROM servicenumber ORDER BY servicenumberid
+        """
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/servicenumber/{servicenumberid}";
+        rr:class tts:ServiceNumber
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:DSLnumber;
+        rr:objectMap [ rr:column "dslnumber"; rr:datatype xsd:integer ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:areaCode;
+        rr:objectMap [ rr:column "areacode"; rr:datatype xsd:integer ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:serviceStatus;
+        rr:objectMap [ rr:column "servicestatus"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasServiceNumber;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Customers>;
+            rr:joinCondition [ rr:child "cstid"; rr:parent "cstid" ]
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasPackage;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Package>;
+            rr:joinCondition [ rr:child "packageid"; rr:parent "packageid" ]
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasDSLType;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_DSLType>;
+            rr:joinCondition [ rr:child "dsltypeid"; rr:parent "dsltypeid" ]
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasModem;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Modem>;
+            rr:joinCondition [ rr:child "modemid"; rr:parent "id" ]
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:servedBy;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_BRAS>;
+            rr:joinCondition [ rr:child "brasid"; rr:parent "id" ]
+        ]
+    ].
+
+# ===============================================================
+# 14. Ticket Mapping
+# ===============================================================
+<#TriplesMap_Ticket>
+    rr:logicalTable [
+        rr:sqlQuery """
+            SELECT 
+                ticketid, title, 
+                to_char(createddate::timestamp, 'YYYY-MM-DD"T"HH24:MI:SS') AS createddate,
+                to_char(closeddate::timestamp, 'YYYY-MM-DD"T"HH24:MI:SS') AS closeddate,
+                (EXTRACT(EPOCH FROM (closeddate::timestamp - createddate::timestamp)))::bigint AS duration_sec,
+                servicenumberid, statusid, priorityid, categoryid, compensationid, escalationid
+            FROM ticket 
+            ORDER BY ticketid
+        """
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/ticket/{ticketid}";
+        rr:class tts:Ticket
+    ];
+    
+    rr:predicateObjectMap [
+        rr:predicate tts:Name;
+        rr:objectMap [ rr:column "title"; rr:datatype xsd:string ]  
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:durationInSeconds;
+        rr:objectMap [ rr:column "duration_sec"; rr:datatype xsd:integer ]  
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:ticketID;
+        rr:objectMap [ rr:column "ticketid"; rr:datatype xsd:integer ]  
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:openTime;
+        rr:objectMap [ rr:column "createddate"; rr:datatype xsd:dateTime ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:CloseTime;
+        rr:objectMap [ rr:column "closeddate"; rr:datatype xsd:dateTime ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasService;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_ServiceNumber>;
+            rr:joinCondition [ rr:child "servicenumberid"; rr:parent "servicenumberid" ]
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasStatus;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Status>;
+            rr:joinCondition [ rr:child "statusid"; rr:parent "statusid" ]
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasPriority;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Priority>;
+            rr:joinCondition [ rr:child "priorityid"; rr:parent "priorityid" ]
+        ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasCategory;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Category>;
+            rr:joinCondition [ rr:child "categoryid"; rr:parent "categoryid" ]
+        ]
+    ].
+
+# ===============================================================
+# 15. Escalation Mapping
+# ===============================================================
+<#TriplesMap_Escalation>
+    rr:logicalTable [
+        rr:sqlQuery """
+            SELECT 
+                escalationid, 
+                to_char(starttime::timestamp, 'YYYY-MM-DD"T"HH24:MI:SS') AS starttime,
+                to_char(closetime::timestamp, 'YYYY-MM-DD"T"HH24:MI:SS') AS closetime,
+                (EXTRACT(EPOCH FROM (closetime::timestamp - starttime::timestamp)))::bigint AS duration_sec,
+                closecode::int AS closecode, team
+            FROM escalation ORDER BY escalationid
+        """
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/escalation/{escalationid}";
+        rr:class tts:Escalation
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:transferTime;
+        rr:objectMap [ rr:column "starttime"; rr:datatype xsd:dateTime ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:durationInSeconds;
+        rr:objectMap [ rr:column "duration_sec"; rr:datatype xsd:integer ]  
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:solvedTime;
+        rr:objectMap [ rr:column "closetime"; rr:datatype xsd:dateTime ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:closeCode;
+        rr:objectMap [ rr:column "closecode"; rr:datatype xsd:integer ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasSupportTeam;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Team>;
+            rr:joinCondition [ rr:child "team"; rr:parent "teamid" ]
+        ]
+    ].
+
+# ===============================================================
+# 16. Compensation Mapping
+# ===============================================================
+<#TriplesMap_Compensation>
+    rr:logicalTable [
+        rr:sqlQuery """
+            SELECT 
+                compensationid, amount::int AS amount, gigabyte::int AS gigabyte, 
+                validity::int AS validity, status, team
+            FROM compensation ORDER BY compensationid
+        """
+    ];
+    rr:subjectMap [
+        rr:template "http://example.com/tts/compensation/{compensationid}";
+        rr:class tts:Compensation
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Amount;
+        rr:objectMap [ rr:column "amount"; rr:datatype xsd:integer ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:GigaByte;
+        rr:objectMap [ rr:column "gigabyte"; rr:datatype xsd:integer ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:Validity;
+        rr:objectMap [ rr:column "validity"; rr:datatype xsd:integer ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:CompensationStatus;
+        rr:objectMap [ rr:column "status"; rr:datatype xsd:string ]
+    ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasResponsibleTeam;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Team>;
+            rr:joinCondition [ rr:child "team"; rr:parent "teamid" ]
+        ]
+    ].
+
+# ===============================================================
+# 17. Ticket & Compensation Relationship
+# ===============================================================
+<#TriplesMap_Ticket_Compensation>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT ticketid, compensationid FROM ticket WHERE compensationid IS NOT NULL ORDER BY ticketid"
+    ];
+    rr:subjectMap [ rr:template "http://example.com/tts/ticket/{ticketid}"; ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasCompensation;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Compensation>;
+            rr:joinCondition [ rr:child "compensationid"; rr:parent "compensationid" ]
+        ]
+    ].
+
+# ===============================================================
+# 18. Ticket & Escalation Relationship
+# ===============================================================
+<#TriplesMap_Ticket_Escalation>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT ticketid, escalationid FROM ticket WHERE escalationid IS NOT NULL ORDER BY ticketid"
+    ];
+    rr:subjectMap [ rr:template "http://example.com/tts/ticket/{ticketid}"; ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasEscalation;
+        rr:objectMap [
+            rr:parentTriplesMap <#TriplesMap_Escalation>;
+            rr:joinCondition [ rr:child "escalationid"; rr:parent "escalationid" ]
+        ]
+    ].
+
+# ===============================================================
+# 19. BRAS & ServiceNumber (Inverse)
+# ===============================================================
+<#TriplesMap_BRAS_Services>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT b.id AS brasid, s.servicenumberid FROM bras b INNER JOIN servicenumber s ON b.id = s.brasid ORDER BY b.id"
+    ];
+    rr:subjectMap [ rr:template "http://example.com/tts/bras/{brasid}"; ];
+    rr:predicateObjectMap [
+        rr:predicate tts:servesService;
+        rr:objectMap [ rr:template "http://example.com/tts/servicenumber/{servicenumberid}" ]
+    ].
+
+# ===============================================================
+# 20. Team & SupportAgent (Inverse)
+# ===============================================================
+<#TriplesMap_Team_Agents>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT t.teamid, a.agentid FROM team t INNER JOIN supportagent a ON t.teamid = a.teamid ORDER BY t.teamid"
+    ];
+    rr:subjectMap [ rr:template "http://example.com/tts/team/{teamid}"; ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasAgent;
+        rr:objectMap [ rr:template "http://example.com/tts/agent/{agentid}" ]
+    ].
+
+# ===============================================================
+# 21. Customer & ServiceNumber (Inverse)
+# ===============================================================
+<#TriplesMap_Customer_Services>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT c.nationalid, s.servicenumberid FROM customers c INNER JOIN servicenumber s ON c.cstid = s.cstid ORDER BY c.nationalid"
+    ];
+    rr:subjectMap [ rr:template "http://example.com/tts/customer/{nationalid}"; ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasService;
+        rr:objectMap [ rr:template "http://example.com/tts/servicenumber/{servicenumberid}" ]
+    ].
+
+# ===============================================================
+# 22. Category & Ticket (Inverse)
+# ===============================================================
+<#TriplesMap_Category_Tickets>
+    rr:logicalTable [
+        rr:sqlQuery "SELECT c.categoryid, t.ticketid FROM category c INNER JOIN ticket t ON c.categoryid = t.categoryid ORDER BY c.categoryid"
+    ];
+    rr:subjectMap [ rr:template "http://example.com/tts/category/{categoryid}"; ];
+    rr:predicateObjectMap [
+        rr:predicate tts:hasTicket;
+        rr:objectMap [ rr:template "http://example.com/tts/ticket/{ticketid}" ]
+    ].
