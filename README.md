@@ -47,7 +47,7 @@ Clone the repository:
 
 Bash
 
-git clone https://github.com/yourusername/KGraph-TTS.git
+git clone https://github.com/MinaHawarei/KGraph-TTS
 Open final.owx in Protégé.
 
 Go to the Reasoner menu and select Start Reasoner.
